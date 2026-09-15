@@ -4,6 +4,8 @@
 
 ### 1. Install dependencies
 
+Tested with Python 3.14.7.
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate
@@ -36,7 +38,7 @@ data/
 └── exported/
 ```
 
-### 4. Run the notebooks
+### 3. Run the notebooks
 
 ```bash
 jupyter lab
@@ -44,6 +46,6 @@ jupyter lab
 
 Run the notebooks in order:
 
-1. `01_exploratory_data_analysis.ipynb` — cleans the raw CSVs and exports `data/exported/exported_data.csv`
+1. `01_exploratory_data_analysis.ipynb`: cleans the raw CSVs and exports `data/exported/exported_data.csv`
 2. `02_classification.ipynb`
 3. `03_clustering.ipynb`
